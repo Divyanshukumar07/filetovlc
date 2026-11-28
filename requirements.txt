@@ -1,0 +1,13 @@
+pyrogram>=2.0.106
+TgCrypto>=1.2.5
+aiohttp>=3.9.3
+python-dotenv>=1.0.1
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+firebase-admin
+requests
+yt-dlp
+deno
+yt-dlp-ejs
+fastdotcom
